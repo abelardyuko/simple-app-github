@@ -2,7 +2,7 @@ name: Build, Push and Deploy Docker Image
 run-name: Build, Push and Deploy Image
 on: [push]
 env:
-  IMAGE_NAME: "ghcr.io/abelardyuko/nginx-Abe"
+  IMAGE_NAME: "ghcr.io/abelardyuko/nginx-username_adinusa"
 jobs:
   build-push-image:
     runs-on: ubuntu-latest
